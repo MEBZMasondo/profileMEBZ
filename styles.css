@@ -428,3 +428,37 @@ li {
     color: #2563eb;
     transform: translateY(-2px);
   }
+
+
+
+
+
+
+
+
+.about-me-image {
+  width: 250px;
+  border-radius: 10px;
+  border: 3px solid black;      
+}
+
+.about-me-image-container {
+  width: 250px;
+  border-radius: 10px;
+  border: 3px solid black;        
+}
+
+.about-me-container {
+  max-width: 100%;
+  margin: auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.about-me-body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background-color: #f4f4f4;
+}
