@@ -1,105 +1,143 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Developer Profile</title>
-    <link rel="stylesheet" href="styles.css"/>
-    <link rel="stylesheet" href="fontawesome/fontawesome-free-5.15.4-web/css/all.min.css">
+    <meta
+      name="description"
+      content="Professional software developer profile with work history, education, projects, CV download, and default email contact."
+    />
+    <title>Software Developer Profile</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">SD</span>
+        <span class="brand-text">Developer Profile</span>
+      </a>
 
-    <!-- HEADER -->
-    <!-- <div id="header-placeholder"></div> -->
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
 
-  <header>
-  <div>
-    <a href="/index.html">
-      Mondli Masondo
-    </a>
-  </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#experience">Work</a>
+        <a href="#education">Education</a>
+        <a href="#skills">What I do</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </header>
 
-  <nav>
-    <a href="/about.html" class="button-header">About</a>
-    <a href="/projects.html" class="button-header">Projects</a>
-    <a href="/contact.html" class="button-header">Contact</a>
-    <a href="../blog/index_fields.html" class="button-header">Personal Blog</a>
-  </nav>
-</header>
-
-    <section class="container" id="home">
-    
-      <div class="hero">
-        <div class="hero-left">
-          <img src="images/profile.jpg" alt="Profile Photo" class="profile-img"/>
-        </div>
-
-        <div class="hero-right">
-          <h1><i class="fas fa-user-graduate"></i> Mondli Eddie Masondo</h1><br>
-          <p><i class="fas fa-keyboard"></i>
-            Software Developer</p>
-          <p><i class="fas fa-book"></i>
-            BSC Computer Science and Information Technology</p>
-          <p><i class="fas fa-university"></i>
-            University of KwaZulu Natal - UKZN</p>
-
-          <div>
-            <a href="docs/CV_Mondli_Masondo.pdf" class="button"><i class="fas fa-file-pdf"></i> Download CV</a>
-            <a href="mailto:mondlime8@gmail.com" class="button"><i class="fas fa-envelope-open"></i> Send Email</a>
-            <a href="blog/index_fields.html" class="button"><i class="fas fa-newspaper"></i> View My Blog</a>
-            <a href="/about.html" class="button"><i class="fas fa-user"></i> More About Me</a>
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Software Developer</p>
+          <div class="hero-title-row">
+            <h1 id="profile-name">MONDLI EDDIE MASONDO</h1>
+            <div class="profile-links" aria-label="Profile links">
+              <a id="hero-github-link" href="https://github.com/MEBZMasondo" target="_blank" rel="noreferrer" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2C6.48 2 2 6.58 2 12.24c0 4.52 2.87 8.35 6.84 9.71.5.09.68-.22.68-.49v-1.9c-2.78.62-3.37-1.22-3.37-1.22-.45-1.19-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.56 2.36 1.11 2.93.85.09-.67.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05A9.36 9.36 0 0 1 12 6.93c.85 0 1.7.12 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.16 10.16 0 0 0 22 12.24C22 6.58 17.52 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a id="hero-linkedin-link" href="https://www.linkedin.com/in/mondli-masondo-96b71b230/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6.94 8.98H3.72V20h3.22V8.98ZM5.33 4a1.87 1.87 0 1 0 0 3.74 1.87 1.87 0 0 0 0-3.74Zm14.95 9.66c0-3.1-1.66-4.54-3.87-4.54-1.78 0-2.58.98-3.03 1.67V8.98h-3.21V20h3.21v-6.16c0-1.65.31-3.25 2.36-3.25 2.02 0 2.05 1.89 2.05 3.36V20h3.21v-6.34Z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
           </div>
+          <p class="hero-summary" id="profile-summary">
+            Software Developer experienced in enterprise Java and Angular systems, Spring Framework, REST APIs, and Oracle databases.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="button primary"
+              id="email-link"
+              href="mailto:mondlime8@gmail.com"
+            >
+              Contact Me
+            </a>
+            <a class="button secondary" id="download-cv" href="assets/Mondli_Masondo_CV.pdf" download>
+              Download CV
+            </a>
+          </div>
+
+          <ul class="stats" aria-label="Professional highlights">
+            <li>
+              <strong id="years-stat">2+</strong>
+              <span>Years building</span>
+            </li>
+            <li>
+              <strong id="projects-stat">5+</strong>
+              <span>Projects shipped</span>
+            </li>
+            <li>
+              <strong>Remote</strong>
+              <span>Team ready</span>
+            </li>
+          </ul>
         </div>
-      </div>
 
-      <div class="section">
-        <h2>ABOUT ME</h2>
-        <p>Software Developer working in enterprise-grade web systems and cross-platform mobile development.</p>
-      </div>
-
-      <div class="section">
-        <h2>SKILLS AND PROJECTS</h2>
-        <!-- <h2>Skills and Projects</h2> -->
-        <div class="skills">
-          <a href="skills/java.html" class="skills primary">
-            <!-- <i class="fas fa-info"></i> -->
-            <span>Java</span>
-            <i class="fas fa-chevron-right"></i>
-          </a>
-          <a href="skills/spring-framework.html" class="skills primary">
-            <span>Spring Framework</span>
-            <i class="fas fa-chevron-right"></i>
-          </a>
-          <a href="skills/angular.html" class="skills primary">
-            <span>Angular</span>
-            <i class="fas fa-chevron-right"></i>
-          </a>
-          <a href="skills/flutter.html" class="skills primary">
-            <span>Flutter</span>
-            <i class="fas fa-chevron-right"></i>
-          </a>
-
-          <!-- TODO -->
-           <!-- <a href="skills/flutter.html" class="skills primary">
-            <span>SQL</span>
-            <i class="fas fa-chevron-right"></i>
-          </a>
-           <a href="skills/flutter.html" class="skills primary">
-            <span>Python and ML</span>
-            <i class="fas fa-chevron-right"></i>
-          </a>
-          <a href="skills/flutter.html" class="skills primary">
-            <span>C/C++</span>
-            <i class="fas fa-chevron-right"></i>
-          </a> -->
-
+        <div class="hero-visual" aria-label="Professional profile portrait">
+          <img src="assets/profile.jpeg" alt="Portrait" />
         </div>
-      </div>
+      </section>
 
- 
-  <script src="js/header.js"></script>
-  <script src="js/footer.js"></script>
-    <div id="footer-placeholder"></div>
+      <section class="section split-section" id="experience">
+        <div class="section-heading">
+          <p class="section-kicker">Work history</p>
+          <h2>Experience</h2>
+        </div>
+        <div class="timeline" id="work-history"></div>
+      </section>
+
+      <section class="section split-section" id="education">
+        <div class="section-heading">
+          <p class="section-kicker">Background</p>
+          <h2>Education</h2>
+        </div>
+        <div class="education-list" id="education-list"></div>
+      </section>
+
+      <section class="section intro-section" id="skills" aria-label="Skills overview">
+        <div>
+          <p class="section-kicker">What I do</p>
+          <h2>Practical software for real users.</h2>
+        </div>
+        <div class="skill-grid" id="skills-list"></div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-title-row">
+          <div>
+            <p class="section-kicker">Selected work</p>
+            <h2>Projects</h2>
+          </div>
+          <a class="text-link" id="github-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <div class="project-grid" id="project-list"></div>
+      </section>
+    </main>
+
+    <div class="email-popup" id="email-popup" role="dialog" aria-modal="true" aria-labelledby="email-popup-title" hidden>
+      <div class="email-popup-panel">
+        <button class="popup-close" id="close-email-popup" type="button" aria-label="Close message">×</button>
+        <h2 id="email-popup-title">Email app not opening?</h2>
+        <p>Please send your message to <strong>mondlime8@gmail.com</strong>.</p>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <span id="footer-name">Mondli Eddie Masondo</span>
+      <span id="footer-year"></span>
+    </footer>
+
+    <script src="script.js"></script>
   </body>
- 
 </html>
